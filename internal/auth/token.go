@@ -27,6 +27,8 @@ type Claims struct {
 	Roles     []string `json:"roles,omitempty"`
 	Delegated bool     `json:"delegated,omitempty"`
 	Tool      string   `json:"tool,omitempty"`
+	Repo      string   `json:"repo,omitempty"`
+	Command   string   `json:"command,omitempty"`
 	JTI       string   `json:"jti"`
 }
 
@@ -47,17 +49,33 @@ func NewIssuer(clk *clock.Clock) (*Issuer, error) {
 func Audience(serverID string) string { return "mcp://" + serverID }
 
 func (i *Issuer) Issue(subject, audience, tenant string, roles []string, ttl time.Duration, delegated bool, tool string) (string, error) {
+	return i.issue(Claims{
+		Subject: subject, Audience: audience, TenantID: tenant,
+		Roles: roles, Delegated: delegated, Tool: tool,
+		ExpiresAt: i.clock.Now().Unix() + int64(ttl/time.Second),
+	})
+}
+
+func (i *Issuer) IssueScoped(subject, audience, tenant, repo, command string, ttl time.Duration) (string, error) {
+	return i.issue(Claims{
+		Subject: subject, Audience: audience, TenantID: tenant,
+		Delegated: true, Tool: "shell", Repo: repo, Command: command,
+		ExpiresAt: i.clock.Now().Unix() + int64(ttl/time.Second),
+	})
+}
+
+func (i *Issuer) issue(claims Claims) (string, error) {
 	now := i.clock.Now().Unix()
 	rawID := make([]byte, 8)
 	if _, err := rand.Read(rawID); err != nil {
 		return "", err
 	}
-	claims := Claims{
-		Issuer: IssuerName, Subject: subject, Audience: audience,
-		ExpiresAt: now + int64(ttl/time.Second), IssuedAt: now, TenantID: tenant,
-		Roles: roles, Delegated: delegated, Tool: tool,
-		JTI: base64.RawURLEncoding.EncodeToString(rawID),
+	claims.Issuer = IssuerName
+	claims.IssuedAt = now
+	if claims.ExpiresAt == 0 {
+		claims.ExpiresAt = now + 60
 	}
+	claims.JTI = base64.RawURLEncoding.EncodeToString(rawID)
 	header, _ := json.Marshal(map[string]string{"alg": "EdDSA", "typ": "JWT"})
 	payload, err := json.Marshal(claims)
 	if err != nil {

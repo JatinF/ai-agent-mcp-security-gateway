@@ -49,6 +49,8 @@ go run ./cmd/gateway bench
 
 `demo` and `bench` print JSON. Docker and kubectl are not required. The Makefile wraps the same commands for a machine that has `make`.
 
+Repo-scoped credentials and shell/git authorization live in `internal/sandbox`. `git push` is denied. `git status`, `git diff`, and `go test` are allowed when the JWT `repo` claim is `synthetic-cedar/lab`. This is not a container runtime.
+
 `gateway`, `registry`, `approval-service`, and `audit-collector` each accept `health` and `check`. Anything else prints that the multi-process stack was not started and listens on `127.0.0.1` ports 8090, 8091, 8092, and 8093. The default gateway listener serves health and metrics. The `/v1` lab API is exercised in process by the tests.
 
 ## Boundary
