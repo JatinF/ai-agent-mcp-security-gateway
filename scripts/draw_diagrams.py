@@ -1,4 +1,4 @@
-"""Architecture diagram definitions.
+"""Hand-drawn architecture diagrams for this repository: python scripts/draw_diagrams.py
 
 Writes docs/diagrams/sketch-*.svg. Edit the specs here, never the SVGs. Output is deterministic.
 """
