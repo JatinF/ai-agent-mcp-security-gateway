@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="921" viewBox="0 0 1400 921" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" role="img" aria-label="Every stop the gateway can return">
+<title>Every stop the gateway can return</title>
+<rect x="0" y="0" width="1400" height="921" rx="14" fill="#fffdf8"/>
+<polygon points="270.9,116.6 680.6,116.3 680.1,179.5 269.8,180.0" fill="#fdf0c4"/>
+<path d="M270.5,117.1 Q476.0,115.7 681.6,118.7 M270.8,118.3 Q476.8,117.6 682.7,118.2 M680.8,113.6 Q680.3,146.5 679.2,179.3 M680.7,113.4 Q680.6,146.9 680.2,180.5 M681.2,179.4 Q476.5,180.7 271.7,179.8 M682.4,179.9 Q476.6,179.1 270.9,180.6 M271.7,181.8 Q272.6,148.5 272.1,115.2 M270.8,180.8 Q271.4,147.9 272.2,114.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="475.8" y="149.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Gateway up?</text>
+<polygon points="718.2,118.7 1129.5,118.3 1129.9,179.3 720.8,180.4" fill="#fbd5d5"/>
+<path d="M718.4,119.0 Q924.3,116.0 1130.2,118.4 M718.1,118.3 Q924.7,117.2 1131.3,118.7 M1127.3,116.4 Q1128.2,149.1 1127.7,181.8 M1129.0,115.6 Q1127.8,149.0 1127.8,182.4 M1128.8,180.8 Q923.9,182.2 718.9,180.8 M1128.5,179.7 Q923.8,182.4 719.0,181.0 M719.4,180.7 Q719.0,148.6 720.2,116.6 M719.8,180.4 Q720.3,149.2 720.1,118.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="924.2" y="149.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">gateway_unavailable</text>
+<polygon points="271.7,214.5 680.7,212.2 681.6,277.1 273.1,277.2" fill="#fdf0c4"/>
+<path d="M269.2,214.3 Q474.9,211.9 680.6,213.0 M269.3,213.6 Q474.9,211.2 680.6,212.9 M679.0,214.4 Q680.0,245.5 680.3,276.7 M679.7,213.3 Q678.7,245.8 679.2,278.2 M681.0,275.1 Q475.1,273.3 269.3,275.5 M681.1,275.0 Q475.9,277.6 270.7,276.1 M271.7,279.2 Q271.7,246.8 272.4,214.3 M271.3,277.4 Q272.2,245.7 272.2,214.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="475.8" y="245.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Token valid on the lab clock?</text>
+<polygon points="719.3,212.9 1129.6,215.9 1129.8,277.2 721.3,277.0" fill="#fbd5d5"/>
+<path d="M718.8,213.0 Q924.1,211.8 1129.4,213.5 M719.5,215.0 Q924.9,217.9 1130.4,215.0 M1127.8,209.6 Q1127.6,243.2 1127.7,276.8 M1129.3,210.9 Q1128.3,244.4 1128.4,277.8 M1129.6,276.6 Q923.8,278.2 717.9,276.0 M1129.4,275.6 Q923.7,277.0 718.0,277.0 M720.5,276.9 Q720.5,243.2 719.2,209.4 M720.7,276.8 Q721.0,244.0 720.7,211.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="924.2" y="245.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">credential_rejected</text>
+<polygon points="271.0,310.2 678.5,308.1 681.9,372.6 271.7,373.7" fill="#fdf0c4"/>
+<path d="M270.6,309.4 Q476.8,307.9 682.9,309.5 M270.1,309.5 Q476.7,311.8 683.3,309.2 M680.2,309.5 Q680.0,342.1 679.8,374.8 M680.1,308.6 Q680.0,341.2 678.9,373.7 M679.3,371.9 Q474.1,373.1 268.9,372.1 M680.1,372.1 Q474.5,371.3 269.0,371.1 M272.2,373.0 Q272.6,341.2 271.7,309.5 M271.5,373.2 Q271.8,341.1 271.6,308.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="475.8" y="341.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Audience is this server?</text>
+<polygon points="719.8,310.1 1128.3,311.8 1129.2,373.5 721.8,371.0" fill="#fbd5d5"/>
+<path d="M718.5,309.2 Q924.9,307.0 1131.3,309.9 M717.2,309.1 Q924.9,312.2 1132.5,310.6 M1128.8,308.6 Q1129.4,342.2 1129.2,375.9 M1129.4,309.2 Q1128.4,342.6 1128.4,375.9 M1129.1,371.6 Q923.3,370.3 717.6,371.6 M1128.0,372.1 Q923.1,372.5 718.1,370.9 M719.0,375.6 Q719.2,342.3 720.6,309.0 M719.5,373.5 Q719.5,340.5 720.6,307.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="924.2" y="341.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">audience_mismatch</text>
+<polygon points="271.3,407.6 681.3,405.0 678.6,472.6 271.9,471.8" fill="#fdf0c4"/>
+<path d="M271.7,405.8 Q475.5,407.2 679.3,407.0 M271.9,405.1 Q476.5,407.2 681.0,405.0 M680.1,405.1 Q679.8,438.3 679.5,471.5 M679.4,403.3 Q679.8,437.3 679.3,471.3 M681.8,470.5 Q476.1,471.3 270.4,470.3 M680.2,470.4 Q474.8,470.6 269.3,471.5 M272.6,470.9 Q272.4,437.4 272.3,404.0 M272.3,471.5 Q272.8,438.0 271.6,404.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="475.8" y="428.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Registry up · identity active</text>
+<text x="475.8" y="448.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">· same tenant?</text>
+<polygon points="719.4,407.3 1129.2,406.5 1128.0,470.4 718.2,469.5" fill="#fbd5d5"/>
+<path d="M719.2,405.3 Q924.8,408.2 1130.4,406.8 M720.1,405.5 Q925.4,405.3 1130.8,405.5 M1127.9,406.4 Q1129.1,439.6 1129.4,472.8 M1129.4,405.0 Q1128.9,438.3 1128.1,471.6 M1129.6,471.0 Q923.3,473.2 716.9,470.4 M1130.1,470.0 Q923.5,471.8 716.9,470.5 M720.6,473.6 Q720.3,439.2 720.5,404.7 M719.6,474.4 Q719.7,439.4 719.2,404.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="924.2" y="428.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">registry_unavailable · identity_revoked</text>
+<text x="924.2" y="448.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">identity_inactive · tenant_forbidden</text>
+<polygon points="269.8,506.3 681.6,505.5 680.9,568.2 270.2,567.1" fill="#fdf0c4"/>
+<path d="M270.3,505.7 Q476.9,506.8 683.5,505.8 M270.0,504.4 Q476.2,503.4 682.3,504.2 M680.1,504.8 Q680.2,537.8 680.3,570.7 M678.9,505.2 Q679.7,537.8 680.5,570.3 M683.2,566.4 Q476.8,565.1 270.4,566.4 M682.0,567.5 Q477.2,567.9 272.4,566.9 M272.2,569.1 Q271.5,535.2 271.9,501.3 M271.1,569.4 Q270.3,535.9 271.2,502.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="475.8" y="536.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Tool in catalog · scope matches?</text>
+<polygon points="718.2,504.0 1129.1,505.7 1129.1,566.1 720.1,566.8" fill="#fbd5d5"/>
+<path d="M719.0,504.3 Q924.5,502.2 1129.9,505.9 M718.0,505.7 Q924.0,503.9 1129.9,504.8 M1127.8,504.3 Q1127.0,537.5 1127.6,570.8 M1127.6,504.8 Q1127.7,538.2 1128.4,571.6 M1129.3,565.9 Q922.3,566.7 715.3,566.9 M1128.9,566.2 Q922.5,564.3 716.1,566.6 M720.7,566.1 Q721.5,534.3 720.9,502.4 M719.5,566.7 Q719.8,534.9 719.8,503.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="924.2" y="536.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">denied · policy_review_required</text>
+<polygon points="271.0,600.7 679.1,599.2 678.4,664.3 270.7,664.7" fill="#fdf0c4"/>
+<path d="M270.6,600.3 Q475.7,603.4 680.8,602.0 M271.3,601.2 Q476.6,601.9 682.0,601.9 M680.5,598.0 Q680.9,630.7 680.6,663.5 M679.0,599.0 Q679.3,631.1 679.2,663.1 M682.2,662.4 Q475.6,662.1 269.0,662.5 M681.0,662.2 Q474.4,659.8 267.9,662.3 M272.5,666.0 Q271.5,632.7 271.5,599.3 M270.7,664.6 Q270.3,632.1 270.7,599.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="475.8" y="632.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Policy (default-deny Rego) permits?</text>
+<polygon points="720.3,602.5 1129.4,600.6 1128.1,663.1 719.5,662.3" fill="#fbd5d5"/>
+<path d="M720.8,600.1 Q925.1,602.9 1129.5,601.2 M719.1,600.5 Q924.0,600.3 1129.0,600.7 M1129.2,596.1 Q1127.6,631.5 1127.4,666.8 M1128.3,597.3 Q1127.1,631.7 1127.3,666.1 M1132.7,662.4 Q924.2,662.2 715.7,662.2 M1132.1,663.9 Q924.6,662.0 717.1,663.3 M719.0,665.4 Q719.4,632.5 719.4,599.7 M719.6,664.0 Q719.8,631.5 719.5,599.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="924.2" y="632.0" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">denied · policy_unavailable</text>
+<polygon points="270.0,695.2 680.1,697.3 679.6,760.8 272.0,760.0" fill="#fde0cf"/>
+<path d="M271.4,697.3 Q477.0,695.5 682.7,696.9 M269.8,698.0 Q476.1,694.4 682.3,696.5 M679.8,694.4 Q680.6,730.0 680.4,765.6 M679.0,694.6 Q679.9,729.8 679.8,765.0 M683.2,761.3 Q476.4,759.5 269.7,761.5 M682.6,761.3 Q475.9,758.7 269.2,761.5 M271.0,763.7 Q270.9,730.5 272.0,697.2 M271.4,763.3 Q271.3,729.3 272.6,695.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="475.8" y="719.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Sensitive tool: live grant</text>
+<text x="475.8" y="739.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">approved by another human?</text>
+<polygon points="718.2,696.5 1130.0,698.5 1129.3,763.9 721.7,761.2" fill="#fbd5d5"/>
+<path d="M719.8,695.9 Q926.2,695.6 1132.5,696.7 M718.9,696.2 Q925.0,695.5 1131.0,696.5 M1129.4,692.5 Q1128.2,727.8 1128.1,763.1 M1128.3,692.1 Q1127.6,727.1 1128.3,762.1 M1130.0,760.9 Q924.2,760.1 718.3,762.6 M1128.2,760.9 Q922.9,763.3 717.6,762.8 M719.6,764.4 Q719.9,729.0 721.0,693.6 M720.5,764.5 Q720.4,728.4 719.5,692.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="924.2" y="719.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">approval_required · grant_expired</text>
+<text x="924.2" y="739.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">grant_revoked · self_approval</text>
+<polygon points="273.3,796.5 681.8,794.0 678.9,862.9 273.4,864.9" fill="#d5f0da"/>
+<path d="M269.9,795.9 Q475.9,797.4 681.9,795.2 M270.6,796.6 Q476.1,795.4 681.6,796.2 M680.6,793.7 Q680.4,829.4 679.3,865.0 M679.0,793.6 Q678.8,828.9 680.1,864.1 M683.0,862.1 Q474.9,861.3 266.8,863.0 M683.4,862.5 Q475.4,861.8 267.5,863.3 M272.0,865.2 Q272.3,828.6 272.3,792.1 M271.3,866.6 Q270.7,829.3 270.9,792.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="475.8" y="818.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">permit / grant_permit</text>
+<text x="475.8" y="842.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">mint 60 s credential → mock</text>
+<polygon points="718.6,797.5 1128.7,795.2 1128.0,865.0 720.0,862.0" fill="#e9e0fa"/>
+<path d="M717.8,795.0 Q924.4,797.9 1131.0,796.6 M717.7,794.9 Q924.1,793.1 1130.6,795.1 M1129.3,791.7 Q1129.7,828.5 1129.2,865.3 M1129.0,793.0 Q1128.1,829.3 1127.5,865.6 M1128.5,862.4 Q923.2,861.9 718.0,863.3 M1128.6,862.0 Q923.4,864.6 718.1,863.4 M720.6,864.4 Q719.7,829.3 719.0,794.2 M720.1,864.6 Q719.9,829.5 719.1,794.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="924.2" y="818.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">audit</text>
+<text x="924.2" y="842.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">every permit and every stop</text>
+<path d="M475.7,186.7 Q475.7,197.2 475.5,207.6 M475.9,186.8 Q475.6,197.1 475.7,207.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M470.0,195.0 Q473.1,200.9 476.0,206.7 M470.5,195.2 Q473.2,201.1 476.1,206.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M481.4,195.0 Q478.4,201.0 475.4,207.0 M481.8,194.9 Q478.9,200.9 475.9,206.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M475.3,282.7 Q475.7,293.1 475.8,303.6 M475.8,283.4 Q476.2,293.0 476.4,302.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M470.5,291.7 Q473.1,297.2 475.8,302.6 M470.0,291.6 Q473.0,297.4 475.9,303.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M481.7,291.0 Q478.7,297.2 475.7,303.3 M481.2,291.0 Q478.5,297.0 475.7,303.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M475.3,378.7 Q475.8,389.1 476.1,399.5 M475.9,379.3 Q475.6,389.4 475.2,399.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M470.2,387.3 Q473.1,393.1 475.9,398.8 M470.2,387.2 Q473.1,393.1 475.9,399.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M481.0,387.4 Q478.4,393.1 475.8,398.8 M481.7,387.3 Q478.7,393.1 475.5,399.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M475.3,477.9 Q475.3,487.9 475.3,497.9 M475.2,478.1 Q475.1,488.2 475.2,498.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M470.2,485.9 Q472.9,491.9 475.8,497.9 M469.8,486.6 Q473.0,492.4 476.2,498.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M481.2,486.7 Q478.4,492.5 475.8,498.4 M481.2,486.5 Q478.7,492.1 476.2,497.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M476.1,573.5 Q476.1,583.6 476.3,593.7 M475.3,574.0 Q475.9,583.8 476.4,593.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M470.2,582.1 Q472.8,587.9 475.4,593.7 M470.5,582.4 Q473.3,588.1 476.1,593.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M481.1,582.3 Q478.5,588.0 475.9,593.8 M481.5,582.3 Q478.8,587.9 476.1,593.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M476.0,669.8 Q475.9,679.7 476.2,689.6 M475.9,669.8 Q476.1,679.8 476.1,689.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M470.4,677.9 Q473.2,683.8 476.1,689.7 M470.6,678.3 Q473.3,684.0 475.9,689.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M481.0,677.9 Q478.5,683.9 475.9,689.9 M481.8,677.9 Q478.7,684.0 475.6,690.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M475.1,768.7 Q475.3,778.7 475.3,788.7 M475.9,769.0 Q475.7,779.1 475.4,789.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M469.8,777.6 Q472.7,783.1 475.6,788.6 M470.3,777.5 Q473.2,783.2 476.0,788.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M481.0,777.3 Q478.4,783.1 475.9,788.8 M481.4,777.6 Q478.7,783.1 476.0,788.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="497.9" y="778.9" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">yes</text>
+<path d="M686.4,829.5 Q699.6,829.2 712.9,829.1 M687.4,828.8 Q700.2,829.3 713.1,830.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.0,835.2 Q707.0,832.5 713.0,829.6 M701.0,835.0 Q706.9,832.1 712.8,829.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.5,824.0 Q707.0,826.9 712.6,829.8 M701.3,824.0 Q707.1,826.6 713.0,829.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M686.6,148.4 Q699.7,148.9 712.8,149.3 M687.5,149.3 Q700.1,149.2 712.7,149.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.5,154.7 Q707.2,152.0 712.8,149.1 M701.0,155.0 Q706.8,151.9 712.6,148.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.5,143.7 Q707.3,146.3 713.2,148.8 M701.1,143.1 Q707.2,146.1 713.4,149.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="134.0" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">no</text>
+<path d="M687.2,245.6 Q700.1,245.6 713.0,245.4 M687.5,244.9 Q700.4,244.9 713.3,245.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.0,250.8 Q706.8,248.0 712.6,245.4 M700.9,250.3 Q707.1,247.5 713.4,244.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M700.9,238.9 Q707.0,242.1 713.2,245.1 M701.5,239.0 Q707.3,242.0 713.1,244.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="230.0" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">no</text>
+<path d="M687.4,341.5 Q699.9,341.7 712.4,341.5 M687.6,340.5 Q700.1,340.3 712.6,340.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.6,346.9 Q707.4,344.1 713.1,341.3 M701.1,346.3 Q706.9,343.7 712.6,341.2" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.1,335.3 Q706.9,338.0 712.6,340.8 M701.5,335.2 Q707.2,338.3 712.8,341.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="326.0" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">no</text>
+<path d="M687.5,438.6 Q699.9,438.5 712.4,438.4 M687.4,438.3 Q700.3,438.3 713.3,438.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.6,443.8 Q707.4,440.9 713.3,438.2 M701.0,444.4 Q707.2,441.2 713.4,438.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.3,433.1 Q707.0,435.8 712.7,438.5 M701.6,432.6 Q707.5,435.4 713.4,438.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="423.5" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">no</text>
+<path d="M687.3,536.0 Q699.9,535.9 712.5,536.1 M687.4,536.2 Q700.4,536.1 713.4,536.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.2,541.5 Q707.3,538.6 713.3,535.6 M700.9,541.4 Q706.8,538.8 712.8,536.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.2,530.6 Q707.0,533.3 712.8,535.9 M701.5,530.5 Q707.3,533.2 713.1,535.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="521.0" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">no</text>
+<path d="M686.5,632.4 Q699.9,632.2 713.2,632.3 M686.9,632.3 Q700.0,631.9 713.1,631.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.6,637.4 Q707.2,634.6 712.7,631.8 M701.6,637.3 Q707.1,634.5 712.7,631.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.3,626.0 Q707.1,628.9 712.8,631.7 M701.5,626.0 Q707.5,628.8 713.4,631.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="617.0" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">no</text>
+<path d="M687.6,729.8 Q700.5,729.5 713.3,729.4 M687.2,728.9 Q699.9,728.9 712.6,729.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.2,735.4 Q707.2,732.4 713.2,729.4 M701.3,734.8 Q707.2,732.1 713.1,729.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M701.7,723.7 Q707.4,726.7 713.1,729.7 M701.1,724.0 Q707.2,726.9 713.3,729.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="714.4" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">no</text>
+<text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Every stop the gateway can return</text>
+<text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Checks run top to bottom (internal/mcp/proxy.go). The first failing check ends the call with its reason.</text>
+</svg>
